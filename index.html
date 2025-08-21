@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wi-Fi Robot Simulator</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .controls {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #555;
+        }
+
+        select,
+        button {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .canvas-container {
+            position: relative;
+            margin: 20px 0;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        #mapCanvas {
+            display: block;
+            background: #fafafa;
+        }
+
+        .legend {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 3px;
+        }
+
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+
+        .status.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .metric-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #007bff;
+        }
+
+        .metric-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        .metric-label {
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🌐 Wi-Fi Robot Simulator</h1>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="scenarioSelect">Cenário:</label>
+                <select id="scenarioSelect">
+                    <option value="">Carregando...</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="runSelect">Run:</label>
+                <select id="runSelect">
+                    <option value="">Selecione um cenário primeiro</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="layerSelect">Camada:</label>
+                <select id="layerSelect">
+                    <option value="TOTAL">TOTAL</option>
+                    <option value="L1">L1 (Física)</option>
+                    <option value="L3">L3 (Rede)</option>
+                </select>
+            </div>
+
+            <button id="createScenarioBtn">Criar Cenário Demo</button>
+            <button id="simulateBtn" disabled>Simular</button>
+        </div>
+
+        <div id="status"></div>
+
+        <div class="canvas-container">
+            <canvas id="mapCanvas" width="1200" height="600"></canvas>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color" style="background: #00ff00;"></div>
+                <span>Score 0.0 (Excelente)</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #ffff00;"></div>
+                <span>Score 0.5 (Regular)</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #ff0000;"></div>
+                <span>Score 1.0 (Ruim)</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #0000ff;"></div>
+                <span>AP (Ponto de Acesso)</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #808080;"></div>
+                <span>Parede</span>
+            </div>
+        </div>
+
+        <div class="metrics" id="metrics">
+            <!-- Métricas serão inseridas aqui -->
+        </div>
+
+        <div class="info">
+            <strong>Como usar:</strong>
+            <ul>
+                <li>Clique em "Criar Cenário Demo" para começar</li>
+                <li>Arraste os APs (triângulos azuis) para reposicioná-los</li>
+                <li>Use "Simular" para recalcular com as novas posições</li>
+                <li>Troque entre camadas L1, L3 e TOTAL para ver diferentes métricas</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        class WiFiSimulator {
+            constructor() {
+                this.canvas = document.getElementById('mapCanvas');
+                this.ctx = this.canvas.getContext('2d');
+                this.scale = 20; // pixels por metro
+                this.offsetX = 50;
+                this.offsetY = 50;
+
+                this.currentScenario = null;
+                this.currentRun = null;
+                this.heatmapData = null;
+                this.draggedAP = null;
+                this.isDragging = false;
+
+                this.setupEventListeners();
+                this.loadScenarios();
+            }
+
+            setupEventListeners() {
+                // Canvas events
+                this.canvas.addEventListener('mousedown', this.onMouseDown.bind(this));
+                this.canvas.addEventListener('mousemove', this.onMouseMove.bind(this));
+                this.canvas.addEventListener('mouseup', this.onMouseUp.bind(this));
+
+                // Control events
+                document.getElementById('scenarioSelect').addEventListener('change', this.onScenarioChange.bind(this));
+                document.getElementById('runSelect').addEventListener('change', this.onRunChange.bind(this));
+                document.getElementById('layerSelect').addEventListener('change', this.onLayerChange.bind(this));
+                document.getElementById('createScenarioBtn').addEventListener('click', this.createDemoScenario.bind(this));
+                document.getElementById('simulateBtn').addEventListener('click', this.simulate.bind(this));
+            }
+
+            // Coordenadas do canvas para coordenadas do mundo
+            canvasToWorld(x, y) {
+                return {
+                    x: (x - this.offsetX) / this.scale,
+                    y: (y - this.offsetY) / this.scale
+                };
+            }
+
+            // Coordenadas do mundo para coordenadas do canvas
+            worldToCanvas(x, y) {
+                return {
+                    x: x * this.scale + this.offsetX,
+                    y: y * this.scale + this.offsetY
+                };
+            }
+
+            // Event handlers do mouse
+            onMouseDown(e) {
+                const rect = this.canvas.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const world = this.canvasToWorld(x, y);
+
+                // Verificar se clicou em um AP
+                if (this.currentScenario) {
+                    for (let ap of this.currentScenario.aps) {
+                        const apPos = this.worldToCanvas(ap.x, ap.y);
+                        const distance = Math.sqrt((x - apPos.x) ** 2 + (y - apPos.y) ** 2);
+
+                        if (distance < 15) {
+                            this.draggedAP = ap;
+                            this.isDragging = true;
+                            break;
+                        }
+                    }
+                }
+            }
+
+            onMouseMove(e) {
+                if (this.isDragging && this.draggedAP) {
+                    const rect = this.canvas.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    const world = this.canvasToWorld(x, y);
+
+                    // Limitar dentro dos limites do cenário
+                    world.x = Math.max(0, Math.min(world.x, this.currentScenario.width));
+                    world.y = Math.max(0, Math.min(world.y, this.currentScenario.height));
+
+                    this.draggedAP.x = world.x;
+                    this.draggedAP.y = world.y;
+
+                    this.draw();
+                }
+            }
+
+            onMouseUp() {
+                this.isDragging = false;
+                this.draggedAP = null;
+
+                if (this.currentScenario) {
+                    document.getElementById('simulateBtn').disabled = false;
+                }
+            }
+
+            // Carregar cenários
+            async loadScenarios() {
+                try {
+                    const response = await fetch('/scenarios');
+                    const scenarios = await response.json();
+
+                    const select = document.getElementById('scenarioSelect');
+                    select.innerHTML = '<option value="">Selecione um cenário</option>';
+
+                    for (let scenario of scenarios) {
+                        const option = document.createElement('option');
+                        option.value = scenario.id;
+                        option.textContent = scenario.name;
+                        select.appendChild(option);
+                    }
+                } catch (error) {
+                    this.showStatus('Erro ao carregar cenários: ' + error.message, 'error');
+                }
+            }
+
+            // Mudança de cenário
+            async onScenarioChange(e) {
+                const scenarioId = e.target.value;
+                if (!scenarioId) {
+                    this.currentScenario = null;
+                    this.currentRun = null;
+                    this.heatmapData = null;
+                    this.draw();
+                    return;
+                }
+
+                try {
+                    // Carregar cenário completo da API
+                    const response = await fetch(`/scenarios/${scenarioId}`);
+                    if (!response.ok) throw new Error('Cenário não encontrado');
+
+                    const scenarioData = await response.json();
+                    this.currentScenario = {
+                        id: scenarioData.id,
+                        name: scenarioData.name,
+                        width: scenarioData.width,
+                        height: scenarioData.height,
+                        walls: scenarioData.walls,
+                        aps: scenarioData.aps,
+                        route: scenarioData.route
+                    };
+
+                    // Carregar runs
+                    await this.loadRuns(scenarioId);
+
+                    // Simular automaticamente
+                    await this.simulate();
+
+                } catch (error) {
+                    this.showStatus('Erro ao carregar cenário: ' + error.message, 'error');
+                }
+            }
+
+            // Carregar runs
+            async loadRuns(scenarioId) {
+                try {
+                    const response = await fetch(`/runs/${scenarioId}`);
+                    const runs = await response.json();
+
+                    const select = document.getElementById('runSelect');
+                    select.innerHTML = '<option value="">Selecione um run</option>';
+
+                    for (let run of runs) {
+                        const option = document.createElement('option');
+                        option.value = run.id;
+                        option.textContent = `${run.source} - ${new Date(run.created_at).toLocaleString()}`;
+                        select.appendChild(option);
+                    }
+                } catch (error) {
+                    console.error('Erro ao carregar runs:', error);
+                }
+            }
+
+            // Mudança de run
+            async onRunChange(e) {
+                const runId = e.target.value;
+                if (!runId) return;
+
+                try {
+                    const response = await fetch(`/heatmap/${runId}`);
+                    this.heatmapData = await response.json();
+                    this.draw();
+                    this.updateMetrics();
+                } catch (error) {
+                    this.showStatus('Erro ao carregar heatmap: ' + error.message, 'error');
+                }
+            }
+
+            // Mudança de camada
+            onLayerChange() {
+                if (this.heatmapData) {
+                    this.draw();
+                    this.updateMetrics();
+                }
+            }
+
+            // Criar cenário demo
+            async createDemoScenario() {
+                try {
+                    this.showStatus('Criando cenário demo...', 'info');
+
+                    const scenario = {
+                        name: "Demo Galpão",
+                        width: 30,
+                        height: 18,
+                        walls: [
+                            { x1: 9, y1: 7, x2: 18, y2: 14, loss_db: 10 }
+                        ],
+                        aps: [
+                            { name: "Deco1", x: 6, y: 14, tx_dbm: 18, band: "2.4", channel: 1 },
+                            { name: "Deco2", x: 15, y: 9, tx_dbm: 18, band: "5", channel: 36 },
+                            { name: "Deco3", x: 25, y: 4, tx_dbm: 18, band: "5", channel: 40 }
+                        ],
+                        route: [[2, 16], [8, 16], [12, 8], [22, 8], [28, 2]]
+                    };
+
+                    const response = await fetch('/scenario', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(scenario)
+                    });
+
+                    const result = await response.json();
+                    this.showStatus('Cenário demo criado! Executando simulação...', 'success');
+
+                    // Recarregar cenários
+                    await this.loadScenarios();
+
+                    // Selecionar o novo cenário automaticamente
+                    document.getElementById('scenarioSelect').value = result.scenario_id;
+
+                    // Carregar cenário e executar simulação
+                    await this.onScenarioChange({ target: { value: result.scenario_id } });
+
+                    this.showStatus('Simulação concluída! Cenário demo pronto para uso.', 'success');
+
+                } catch (error) {
+                    this.showStatus('Erro ao criar cenário: ' + error.message, 'error');
+                }
+            }
+
+            // Simular
+            async simulate() {
+                if (!this.currentScenario) return;
+
+                try {
+                    this.showStatus('Simulando...', 'info');
+
+                    const request = {
+                        scenario_id: this.currentScenario.id,
+                        aps_override: this.currentScenario.aps.map(ap => ({
+                            name: ap.name,
+                            x: ap.x,
+                            y: ap.y
+                        }))
+                    };
+
+                    const response = await fetch('/simulate', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(request)
+                    });
+
+                    const result = await response.json();
+
+                    // Carregar o novo run
+                    await this.loadRuns(this.currentScenario.id);
+
+                    // Selecionar o novo run
+                    document.getElementById('runSelect').value = result.run_id;
+                    this.onRunChange({ target: { value: result.run_id } });
+
+                    this.showStatus('Simulação concluída!', 'success');
+                    document.getElementById('simulateBtn').disabled = true;
+
+                } catch (error) {
+                    this.showStatus('Erro na simulação: ' + error.message, 'error');
+                }
+            }
+
+            // Desenhar
+            draw() {
+                this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+
+                if (!this.currentScenario) return;
+
+                // Desenhar grade de fundo
+                this.drawGrid();
+
+                // Desenhar paredes
+                this.drawWalls();
+
+                // Desenhar APs
+                this.drawAPs();
+
+                // Desenhar rota
+                this.drawRoute();
+
+                // Desenhar heatmap
+                if (this.heatmapData) {
+                    this.drawHeatmap();
+                }
+
+                // Desenhar bordas do cenário
+                this.drawScenarioBounds();
+            }
+
+            // Desenhar grade de fundo
+            drawGrid() {
+                this.ctx.strokeStyle = '#f0f0f0';
+                this.ctx.lineWidth = 1;
+
+                const gridSize = 5; // 5 metros por célula
+                const startX = this.offsetX;
+                const startY = this.offsetY;
+                const endX = startX + this.currentScenario.width * this.scale;
+                const endY = startY + this.currentScenario.height * this.scale;
+
+                // Linhas verticais
+                for (let x = startX; x <= endX; x += gridSize * this.scale) {
+                    this.ctx.beginPath();
+                    this.ctx.moveTo(x, startY);
+                    this.ctx.lineTo(x, endY);
+                    this.ctx.stroke();
+                }
+
+                // Linhas horizontais
+                for (let y = startY; y <= endY; y += gridSize * this.scale) {
+                    this.ctx.beginPath();
+                    this.ctx.moveTo(startX, y);
+                    this.ctx.lineTo(endX, y);
+                    this.ctx.stroke();
+                }
+            }
+
+            // Desenhar bordas do cenário
+            drawScenarioBounds() {
+                this.ctx.strokeStyle = '#333';
+                this.ctx.lineWidth = 3;
+                this.ctx.setLineDash([]);
+
+                const x = this.offsetX;
+                const y = this.offsetY;
+                const width = this.currentScenario.width * this.scale;
+                const height = this.currentScenario.height * this.scale;
+
+                this.ctx.strokeRect(x, y, width, height);
+
+                // Título do cenário
+                this.ctx.fillStyle = '#333';
+                this.ctx.font = 'bold 16px Arial';
+                this.ctx.textAlign = 'center';
+                this.ctx.fillText(this.currentScenario.name, x + width / 2, y - 10);
+            }
+
+            // Desenhar paredes
+            drawWalls() {
+                this.ctx.fillStyle = '#808080';
+                this.ctx.strokeStyle = '#404040';
+                this.ctx.lineWidth = 2;
+
+                for (let wall of this.currentScenario.walls) {
+                    const x1 = this.worldToCanvas(wall.x1, wall.y1).x;
+                    const y1 = this.worldToCanvas(wall.x1, wall.y1).y;
+                    const x2 = this.worldToCanvas(wall.x2, wall.y2).x;
+                    const y2 = this.worldToCanvas(wall.x2, wall.y2).y;
+
+                    this.ctx.fillRect(x1, y1, x2 - x1, y2 - y1);
+                    this.ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
+
+                    // Mostrar perda da parede
+                    this.ctx.fillStyle = '#fff';
+                    this.ctx.font = 'bold 12px Arial';
+                    this.ctx.textAlign = 'center';
+                    this.ctx.fillText(`${wall.loss_db} dB`, (x1 + x2) / 2, (y1 + y2) / 2 + 4);
+                    this.ctx.fillStyle = '#808080';
+                }
+            }
+
+            // Desenhar APs
+            drawAPs() {
+                this.ctx.fillStyle = '#0000ff';
+                this.ctx.strokeStyle = '#000080';
+                this.ctx.lineWidth = 2;
+
+                for (let ap of this.currentScenario.aps) {
+                    const pos = this.worldToCanvas(ap.x, ap.y);
+
+                    // Triângulo para AP
+                    this.ctx.beginPath();
+                    this.ctx.moveTo(pos.x, pos.y - 10);
+                    this.ctx.lineTo(pos.x - 8, pos.y + 10);
+                    this.ctx.lineTo(pos.x + 8, pos.y + 10);
+                    this.ctx.closePath();
+                    this.ctx.fill();
+                    this.ctx.stroke();
+
+                    // Nome do AP
+                    this.ctx.fillStyle = '#000';
+                    this.ctx.font = 'bold 12px Arial';
+                    this.ctx.textAlign = 'center';
+                    this.ctx.fillText(ap.name, pos.x, pos.y + 25);
+
+                    // Informações do AP
+                    this.ctx.font = '10px Arial';
+                    this.ctx.fillText(`${ap.band} GHz`, pos.x, pos.y + 38);
+                    this.ctx.fillText(`Ch ${ap.channel}`, pos.x, pos.y + 50);
+                    this.ctx.fillText(`${ap.tx_dbm} dBm`, pos.x, pos.y + 62);
+
+                    this.ctx.fillStyle = '#0000ff';
+                }
+            }
+
+            // Desenhar rota
+            drawRoute() {
+                this.ctx.strokeStyle = '#666';
+                this.ctx.lineWidth = 2;
+                this.ctx.setLineDash([5, 5]);
+
+                this.ctx.beginPath();
+                for (let i = 0; i < this.currentScenario.route.length; i++) {
+                    const pos = this.worldToCanvas(this.currentScenario.route[i][0], this.currentScenario.route[i][1]);
+                    if (i === 0) {
+                        this.ctx.moveTo(pos.x, pos.y);
+                    } else {
+                        this.ctx.lineTo(pos.x, pos.y);
+                    }
+                }
+                this.ctx.stroke();
+                this.ctx.setLineDash([]);
+            }
+
+            // Desenhar heatmap
+            drawHeatmap() {
+                const layer = document.getElementById('layerSelect').value;
+
+                for (let point of this.heatmapData.points) {
+                    const pos = this.worldToCanvas(point.x, point.y);
+                    const score = point.scores[layer];
+
+                    // Cor baseada no score
+                    let color;
+                    if (score === 0) {
+                        color = '#00ff00'; // Verde (excelente)
+                    } else if (score === 0.5) {
+                        color = '#ffff00'; // Amarelo (regular)
+                    } else {
+                        color = '#ff0000'; // Vermelho (ruim)
+                    }
+
+                    this.ctx.fillStyle = color;
+                    this.ctx.globalAlpha = 0.7;
+                    this.ctx.beginPath();
+                    this.ctx.arc(pos.x, pos.y, 8, 0, 2 * Math.PI);
+                    this.ctx.fill();
+                    this.ctx.globalAlpha = 1.0;
+                }
+            }
+
+            // Atualizar métricas
+            updateMetrics() {
+                if (!this.heatmapData) return;
+
+                const layer = document.getElementById('layerSelect').value;
+                const scores = this.heatmapData.points.map(p => p.scores[layer]);
+                const rssiValues = this.heatmapData.points.map(p => p.rssi);
+                const latValues = this.heatmapData.points.map(p => p.lat);
+                const lossValues = this.heatmapData.points.map(p => p.loss);
+
+                const avgScore = scores.reduce((a, b) => a + b, 0) / scores.length;
+                const avgRSSI = rssiValues.reduce((a, b) => a + b, 0) / rssiValues.length;
+                const avgLat = latValues.reduce((a, b) => a + b, 0) / latValues.length;
+                const avgLoss = lossValues.reduce((a, b) => a + b, 0) / lossValues.length;
+
+                const metricsDiv = document.getElementById('metrics');
+                metricsDiv.innerHTML = `
+                    <div class="metric-card">
+                        <div class="metric-value">${avgScore.toFixed(2)}</div>
+                        <div class="metric-label">Score ${layer} Médio</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">${avgRSSI.toFixed(1)} dBm</div>
+                        <div class="metric-label">RSSI Médio</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">${avgLat.toFixed(1)} ms</div>
+                        <div class="metric-label">Latência Média</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">${avgLoss.toFixed(1)}%</div>
+                        <div class="metric-label">Perda Média</div>
+                    </div>
+                `;
+            }
+
+            // Mostrar status
+            showStatus(message, type) {
+                const statusDiv = document.getElementById('status');
+                statusDiv.className = `status ${type}`;
+                statusDiv.textContent = message;
+
+                if (type === 'success') {
+                    setTimeout(() => {
+                        statusDiv.textContent = '';
+                        statusDiv.className = 'status';
+                    }, 3000);
+                }
+            }
+        }
+
+        // Inicializar quando a página carregar
+        document.addEventListener('DOMContentLoaded', () => {
+            new WiFiSimulator();
+        });
+    </script>
+</body>
+
+</html>

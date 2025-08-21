@@ -1,0 +1,379 @@
+2025-08-21 18:21:46,878 - INFO - Recebida requisição de simulação: scenario_id='7a412c0b-42aa-4b91-8a0d-45c5e894d0a2' aps_override=[APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:21:46,879 - INFO - Iniciando simulação para cenário: 7a412c0b-42aa-4b91-8a0d-45c5e894d0a2
+2025-08-21 18:21:46,879 - INFO - APs override: [APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:21:46,880 - INFO - Cenário encontrado: Demo Galpão (ID: 7a412c0b-42aa-4b91-8a0d-45c5e894d0a2)
+2025-08-21 18:21:46,880 - INFO - Walls: 1 paredes
+2025-08-21 18:21:46,880 - INFO - APs: 3 pontos de acesso
+2025-08-21 18:21:46,880 - INFO - Route: 5 pontos na rota
+2025-08-21 18:21:46,880 - INFO - Aplicando override de APs
+2025-08-21 18:21:46,880 - INFO - AP Deco1 movido para (6.0, 14.0)
+2025-08-21 18:21:46,880 - INFO - AP Deco2 movido para (15.0, 9.0)
+2025-08-21 18:21:46,880 - INFO - AP Deco3 movido para (25.0, 4.0)
+2025-08-21 18:21:46,880 - INFO - Run criado: 1b561d7f-0687-49ee-9695-b3cfa5b7b9dc
+2025-08-21 18:21:46,880 - INFO - Simulando ponto 1/5: (2.0, 16.0)
+2025-08-21 18:21:46,880 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,880 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,880 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,880 - ERROR - Nenhum AP válido encontrado para ponto (2.0, 16.0)
+2025-08-21 18:21:46,880 - INFO - Simulando ponto 2/5: (8.0, 16.0)
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Nenhum AP válido encontrado para ponto (8.0, 16.0)
+2025-08-21 18:21:46,881 - INFO - Simulando ponto 3/5: (12.0, 8.0)
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Nenhum AP válido encontrado para ponto (12.0, 8.0)
+2025-08-21 18:21:46,881 - INFO - Simulando ponto 4/5: (22.0, 8.0)
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Nenhum AP válido encontrado para ponto (22.0, 8.0)
+2025-08-21 18:21:46,881 - INFO - Simulando ponto 5/5: (28.0, 2.0)
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:46,881 - ERROR - Nenhum AP válido encontrado para ponto (28.0, 2.0)
+2025-08-21 18:21:46,881 - INFO - Simulação concluída com sucesso. Run ID: 1b561d7f-0687-49ee-9695-b3cfa5b7b9dc
+2025-08-21 18:21:46,882 - INFO - Simulação executada com sucesso. Run ID: 1b561d7f-0687-49ee-9695-b3cfa5b7b9dc
+2025-08-21 18:21:57,557 - INFO - Recebida requisição de simulação: scenario_id='077e64cb-cbe7-4e72-9bd7-5e9d5b7fd721' aps_override=[APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:21:57,557 - INFO - Iniciando simulação para cenário: 077e64cb-cbe7-4e72-9bd7-5e9d5b7fd721
+2025-08-21 18:21:57,557 - INFO - APs override: [APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:21:57,558 - INFO - Cenário encontrado: Demo Galpão (ID: 077e64cb-cbe7-4e72-9bd7-5e9d5b7fd721)
+2025-08-21 18:21:57,558 - INFO - Walls: 1 paredes
+2025-08-21 18:21:57,558 - INFO - APs: 3 pontos de acesso
+2025-08-21 18:21:57,558 - INFO - Route: 5 pontos na rota
+2025-08-21 18:21:57,558 - INFO - Aplicando override de APs
+2025-08-21 18:21:57,558 - INFO - AP Deco1 movido para (6.0, 14.0)
+2025-08-21 18:21:57,559 - INFO - AP Deco2 movido para (15.0, 9.0)
+2025-08-21 18:21:57,559 - INFO - AP Deco3 movido para (25.0, 4.0)
+2025-08-21 18:21:57,559 - INFO - Run criado: df124557-eba3-4253-866a-468b27e5c7b2
+2025-08-21 18:21:57,559 - INFO - Simulando ponto 1/5: (2.0, 16.0)
+2025-08-21 18:21:57,559 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,559 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,559 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,559 - ERROR - Nenhum AP válido encontrado para ponto (2.0, 16.0)
+2025-08-21 18:21:57,559 - INFO - Simulando ponto 2/5: (8.0, 16.0)
+2025-08-21 18:21:57,559 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,559 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,559 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,560 - ERROR - Nenhum AP válido encontrado para ponto (8.0, 16.0)
+2025-08-21 18:21:57,560 - INFO - Simulando ponto 3/5: (12.0, 8.0)
+2025-08-21 18:21:57,560 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,560 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,560 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,560 - ERROR - Nenhum AP válido encontrado para ponto (12.0, 8.0)
+2025-08-21 18:21:57,560 - INFO - Simulando ponto 4/5: (22.0, 8.0)
+2025-08-21 18:21:57,560 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,560 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,560 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,560 - ERROR - Nenhum AP válido encontrado para ponto (22.0, 8.0)
+2025-08-21 18:21:57,560 - INFO - Simulando ponto 5/5: (28.0, 2.0)
+2025-08-21 18:21:57,560 - ERROR - Erro ao calcular RSSI para AP Deco1: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,561 - ERROR - Erro ao calcular RSSI para AP Deco2: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,561 - ERROR - Erro ao calcular RSSI para AP Deco3: 'dict' object has no attribute 'x1'
+2025-08-21 18:21:57,561 - ERROR - Nenhum AP válido encontrado para ponto (28.0, 2.0)
+2025-08-21 18:21:57,561 - INFO - Simulação concluída com sucesso. Run ID: df124557-eba3-4253-866a-468b27e5c7b2
+2025-08-21 18:21:57,561 - INFO - Simulação executada com sucesso. Run ID: df124557-eba3-4253-866a-468b27e5c7b2
+2025-08-21 18:24:39,318 - INFO - Recebida requisição de simulação: scenario_id='077e64cb-cbe7-4e72-9bd7-5e9d5b7fd721' aps_override=[APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:24:39,318 - INFO - Iniciando simulação para cenário: 077e64cb-cbe7-4e72-9bd7-5e9d5b7fd721
+2025-08-21 18:24:39,318 - INFO - APs override: [APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:24:39,319 - INFO - Cenário encontrado: Demo Galpão (ID: 077e64cb-cbe7-4e72-9bd7-5e9d5b7fd721)
+2025-08-21 18:24:39,319 - INFO - Walls: 1 paredes
+2025-08-21 18:24:39,319 - INFO - APs: 3 pontos de acesso
+2025-08-21 18:24:39,319 - INFO - Route: 5 pontos na rota
+2025-08-21 18:24:39,319 - INFO - Aplicando override de APs
+2025-08-21 18:24:39,319 - INFO - AP Deco1 movido para (6.0, 14.0)
+2025-08-21 18:24:39,319 - INFO - AP Deco2 movido para (15.0, 9.0)
+2025-08-21 18:24:39,319 - INFO - AP Deco3 movido para (25.0, 4.0)
+2025-08-21 18:24:39,320 - INFO - Run criado: a8afaaef-679a-48b3-a9a0-2955a65d9f8e
+2025-08-21 18:24:39,320 - INFO - Simulando ponto 1/5: (2.0, 16.0)
+2025-08-21 18:24:39,320 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-101.4dBm
+2025-08-21 18:24:39,320 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:24:39,320 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-126.7dBm
+2025-08-21 18:24:39,320 - ERROR - Nenhum AP válido encontrado para ponto (2.0, 16.0)
+2025-08-21 18:24:39,320 - INFO - Simulando ponto 2/5: (8.0, 16.0)
+2025-08-21 18:24:39,320 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-97.5dBm
+2025-08-21 18:24:39,320 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-118.3dBm
+2025-08-21 18:24:39,320 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-124.8dBm
+2025-08-21 18:24:39,320 - INFO - Melhor AP: Deco1 com RSSI: -97.5 dBm
+2025-08-21 18:24:39,320 - DEBUG - Métricas: L1=1.0, L3=1.0, TOTAL=1.0
+2025-08-21 18:24:39,320 - DEBUG - Sample 80127693-05ff-4d71-bc9b-bea3980d5235 salvo com sucesso
+2025-08-21 18:24:39,320 - INFO - Simulando ponto 3/5: (12.0, 8.0)
+2025-08-21 18:24:39,320 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-117.0dBm
+2025-08-21 18:24:39,320 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-108.4dBm
+2025-08-21 18:24:39,320 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-121.1dBm
+2025-08-21 18:24:39,320 - ERROR - Nenhum AP válido encontrado para ponto (12.0, 8.0)
+2025-08-21 18:24:39,320 - INFO - Simulando ponto 4/5: (22.0, 8.0)
+2025-08-21 18:24:39,320 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-123.1dBm
+2025-08-21 18:24:39,321 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-115.4dBm
+2025-08-21 18:24:39,321 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-102.4dBm
+2025-08-21 18:24:39,321 - ERROR - Nenhum AP válido encontrado para ponto (22.0, 8.0)
+2025-08-21 18:24:39,321 - INFO - Simulando ponto 5/5: (28.0, 2.0)
+2025-08-21 18:24:39,321 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-126.4dBm
+2025-08-21 18:24:39,321 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:24:39,321 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-99.6dBm
+2025-08-21 18:24:39,321 - INFO - Melhor AP: Deco3 com RSSI: -99.6 dBm
+2025-08-21 18:24:39,321 - DEBUG - Métricas: L1=1.0, L3=1.0, TOTAL=1.0
+2025-08-21 18:24:39,321 - DEBUG - Sample 60b1f728-607a-47e7-a9e7-af3487c29bd1 salvo com sucesso
+2025-08-21 18:24:39,321 - INFO - Simulação concluída com sucesso. Run ID: a8afaaef-679a-48b3-a9a0-2955a65d9f8e
+2025-08-21 18:24:39,322 - INFO - Simulação executada com sucesso. Run ID: a8afaaef-679a-48b3-a9a0-2955a65d9f8e
+2025-08-21 18:24:43,107 - INFO - Recebida requisição de simulação: scenario_id='ad4b1e95-e17d-465e-a185-e92c94cdcf5e' aps_override=[APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:24:43,107 - INFO - Iniciando simulação para cenário: ad4b1e95-e17d-465e-a185-e92c94cdcf5e
+2025-08-21 18:24:43,107 - INFO - APs override: [APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:24:43,108 - INFO - Cenário encontrado: Demo Galpão (ID: ad4b1e95-e17d-465e-a185-e92c94cdcf5e)
+2025-08-21 18:24:43,108 - INFO - Walls: 1 paredes
+2025-08-21 18:24:43,108 - INFO - APs: 3 pontos de acesso
+2025-08-21 18:24:43,108 - INFO - Route: 5 pontos na rota
+2025-08-21 18:24:43,108 - INFO - Aplicando override de APs
+2025-08-21 18:24:43,108 - INFO - AP Deco1 movido para (6.0, 14.0)
+2025-08-21 18:24:43,108 - INFO - AP Deco2 movido para (15.0, 9.0)
+2025-08-21 18:24:43,108 - INFO - AP Deco3 movido para (25.0, 4.0)
+2025-08-21 18:24:43,108 - INFO - Run criado: acfc31ac-de85-48fd-9fb1-197428300ec6
+2025-08-21 18:24:43,109 - INFO - Simulando ponto 1/5: (2.0, 16.0)
+2025-08-21 18:24:43,109 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-101.4dBm
+2025-08-21 18:24:43,109 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:24:43,109 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-126.7dBm
+2025-08-21 18:24:43,109 - ERROR - Nenhum AP válido encontrado para ponto (2.0, 16.0)
+2025-08-21 18:24:43,109 - INFO - Simulando ponto 2/5: (8.0, 16.0)
+2025-08-21 18:24:43,109 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-97.5dBm
+2025-08-21 18:24:43,109 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-118.3dBm
+2025-08-21 18:24:43,109 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-124.8dBm
+2025-08-21 18:24:43,109 - INFO - Melhor AP: Deco1 com RSSI: -97.5 dBm
+2025-08-21 18:24:43,109 - DEBUG - Métricas: L1=1.0, L3=1.0, TOTAL=1.0
+2025-08-21 18:24:43,110 - DEBUG - Sample eca62816-ab8d-48de-84e0-64dd825c7a00 salvo com sucesso
+2025-08-21 18:24:43,110 - INFO - Simulando ponto 3/5: (12.0, 8.0)
+2025-08-21 18:24:43,110 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-117.0dBm
+2025-08-21 18:24:43,110 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-108.4dBm
+2025-08-21 18:24:43,110 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-121.1dBm
+2025-08-21 18:24:43,110 - ERROR - Nenhum AP válido encontrado para ponto (12.0, 8.0)
+2025-08-21 18:24:43,110 - INFO - Simulando ponto 4/5: (22.0, 8.0)
+2025-08-21 18:24:43,110 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-123.1dBm
+2025-08-21 18:24:43,110 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-115.4dBm
+2025-08-21 18:24:43,110 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-102.4dBm
+2025-08-21 18:24:43,110 - ERROR - Nenhum AP válido encontrado para ponto (22.0, 8.0)
+2025-08-21 18:24:43,110 - INFO - Simulando ponto 5/5: (28.0, 2.0)
+2025-08-21 18:24:43,110 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-126.4dBm
+2025-08-21 18:24:43,111 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:24:43,111 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-99.6dBm
+2025-08-21 18:24:43,111 - INFO - Melhor AP: Deco3 com RSSI: -99.6 dBm
+2025-08-21 18:24:43,111 - DEBUG - Métricas: L1=1.0, L3=1.0, TOTAL=1.0
+2025-08-21 18:24:43,111 - DEBUG - Sample 39f87a7a-4c00-4943-bec0-2ccb16ca7eab salvo com sucesso
+2025-08-21 18:24:43,111 - INFO - Simulação concluída com sucesso. Run ID: acfc31ac-de85-48fd-9fb1-197428300ec6
+2025-08-21 18:24:43,112 - INFO - Simulação executada com sucesso. Run ID: acfc31ac-de85-48fd-9fb1-197428300ec6
+2025-08-21 18:28:20,861 - INFO - Recebida requisição de simulação: scenario_id='ad4b1e95-e17d-465e-a185-e92c94cdcf5e' aps_override=[APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:28:20,861 - INFO - Iniciando simulação para cenário: ad4b1e95-e17d-465e-a185-e92c94cdcf5e
+2025-08-21 18:28:20,861 - INFO - APs override: [APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:28:20,862 - INFO - Cenário encontrado: Demo Galpão (ID: ad4b1e95-e17d-465e-a185-e92c94cdcf5e)
+2025-08-21 18:28:20,862 - INFO - Walls: 1 paredes
+2025-08-21 18:28:20,862 - INFO - APs: 3 pontos de acesso
+2025-08-21 18:28:20,862 - INFO - Route: 5 pontos na rota
+2025-08-21 18:28:20,862 - INFO - Aplicando override de APs
+2025-08-21 18:28:20,862 - INFO - AP Deco1 movido para (6.0, 14.0)
+2025-08-21 18:28:20,862 - INFO - AP Deco2 movido para (15.0, 9.0)
+2025-08-21 18:28:20,863 - INFO - AP Deco3 movido para (25.0, 4.0)
+2025-08-21 18:28:20,863 - INFO - Run criado: 0e63a396-53e1-4eb1-8e40-69c8294ae6a6
+2025-08-21 18:28:20,863 - INFO - Simulando ponto 1/5: (2.0, 16.0)
+2025-08-21 18:28:20,863 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-101.4dBm
+2025-08-21 18:28:20,863 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:28:20,863 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-126.7dBm
+2025-08-21 18:28:20,863 - ERROR - Nenhum AP válido encontrado para ponto (2.0, 16.0)
+2025-08-21 18:28:20,863 - INFO - Simulando ponto 2/5: (8.0, 16.0)
+2025-08-21 18:28:20,863 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-97.5dBm
+2025-08-21 18:28:20,863 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-118.3dBm
+2025-08-21 18:28:20,863 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-124.8dBm
+2025-08-21 18:28:20,863 - INFO - Melhor AP: Deco1 com RSSI: -97.5 dBm
+2025-08-21 18:28:20,863 - DEBUG - Métricas: L1=1.0, L3=0.5, TOTAL=0.85
+2025-08-21 18:28:20,863 - DEBUG - Sample 08087caa-507f-4f39-9c9b-e146a57a333e salvo com sucesso
+2025-08-21 18:28:20,863 - INFO - Simulando ponto 3/5: (12.0, 8.0)
+2025-08-21 18:28:20,863 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-117.0dBm
+2025-08-21 18:28:20,863 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-108.4dBm
+2025-08-21 18:28:20,864 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-121.1dBm
+2025-08-21 18:28:20,864 - ERROR - Nenhum AP válido encontrado para ponto (12.0, 8.0)
+2025-08-21 18:28:20,864 - INFO - Simulando ponto 4/5: (22.0, 8.0)
+2025-08-21 18:28:20,864 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-123.1dBm
+2025-08-21 18:28:20,864 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-115.4dBm
+2025-08-21 18:28:20,864 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-102.4dBm
+2025-08-21 18:28:20,864 - ERROR - Nenhum AP válido encontrado para ponto (22.0, 8.0)
+2025-08-21 18:28:20,864 - INFO - Simulando ponto 5/5: (28.0, 2.0)
+2025-08-21 18:28:20,864 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-126.4dBm
+2025-08-21 18:28:20,864 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:28:20,864 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-99.6dBm
+2025-08-21 18:28:20,864 - INFO - Melhor AP: Deco3 com RSSI: -99.6 dBm
+2025-08-21 18:28:20,864 - DEBUG - Métricas: L1=1.0, L3=0.5, TOTAL=0.85
+2025-08-21 18:28:20,864 - DEBUG - Sample 770f5f6e-872d-46bd-b504-079ee598497b salvo com sucesso
+2025-08-21 18:28:20,865 - INFO - Simulação concluída com sucesso. Run ID: 0e63a396-53e1-4eb1-8e40-69c8294ae6a6
+2025-08-21 18:28:20,867 - INFO - Simulação executada com sucesso. Run ID: 0e63a396-53e1-4eb1-8e40-69c8294ae6a6
+2025-08-21 18:28:24,456 - INFO - Recebida requisição de simulação: scenario_id='ee263cd9-f9a7-47ca-bc1b-33de9fbe0f7f' aps_override=[APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:28:24,456 - INFO - Iniciando simulação para cenário: ee263cd9-f9a7-47ca-bc1b-33de9fbe0f7f
+2025-08-21 18:28:24,456 - INFO - APs override: [APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:28:24,456 - INFO - Cenário encontrado: Demo Galpão (ID: ee263cd9-f9a7-47ca-bc1b-33de9fbe0f7f)
+2025-08-21 18:28:24,457 - INFO - Walls: 1 paredes
+2025-08-21 18:28:24,457 - INFO - APs: 3 pontos de acesso
+2025-08-21 18:28:24,457 - INFO - Route: 5 pontos na rota
+2025-08-21 18:28:24,457 - INFO - Aplicando override de APs
+2025-08-21 18:28:24,457 - INFO - AP Deco1 movido para (6.0, 14.0)
+2025-08-21 18:28:24,457 - INFO - AP Deco2 movido para (15.0, 9.0)
+2025-08-21 18:28:24,457 - INFO - AP Deco3 movido para (25.0, 4.0)
+2025-08-21 18:28:24,457 - INFO - Run criado: 73de18c1-582a-4b90-bdba-1a31fe8f0d3c
+2025-08-21 18:28:24,457 - INFO - Simulando ponto 1/5: (2.0, 16.0)
+2025-08-21 18:28:24,457 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-101.4dBm
+2025-08-21 18:28:24,457 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:28:24,457 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-126.7dBm
+2025-08-21 18:28:24,457 - ERROR - Nenhum AP válido encontrado para ponto (2.0, 16.0)
+2025-08-21 18:28:24,457 - INFO - Simulando ponto 2/5: (8.0, 16.0)
+2025-08-21 18:28:24,457 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-97.5dBm
+2025-08-21 18:28:24,457 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-118.3dBm
+2025-08-21 18:28:24,457 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-124.8dBm
+2025-08-21 18:28:24,457 - INFO - Melhor AP: Deco1 com RSSI: -97.5 dBm
+2025-08-21 18:28:24,457 - DEBUG - Métricas: L1=1.0, L3=0.5, TOTAL=0.85
+2025-08-21 18:28:24,457 - DEBUG - Sample f9e505e8-d3bb-47bc-a48f-559456d364f0 salvo com sucesso
+2025-08-21 18:28:24,457 - INFO - Simulando ponto 3/5: (12.0, 8.0)
+2025-08-21 18:28:24,457 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-117.0dBm
+2025-08-21 18:28:24,457 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-108.4dBm
+2025-08-21 18:28:24,457 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-121.1dBm
+2025-08-21 18:28:24,457 - ERROR - Nenhum AP válido encontrado para ponto (12.0, 8.0)
+2025-08-21 18:28:24,457 - INFO - Simulando ponto 4/5: (22.0, 8.0)
+2025-08-21 18:28:24,457 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-123.1dBm
+2025-08-21 18:28:24,458 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-115.4dBm
+2025-08-21 18:28:24,458 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-102.4dBm
+2025-08-21 18:28:24,458 - ERROR - Nenhum AP válido encontrado para ponto (22.0, 8.0)
+2025-08-21 18:28:24,458 - INFO - Simulando ponto 5/5: (28.0, 2.0)
+2025-08-21 18:28:24,458 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-126.4dBm
+2025-08-21 18:28:24,458 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:28:24,458 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-99.6dBm
+2025-08-21 18:28:24,458 - INFO - Melhor AP: Deco3 com RSSI: -99.6 dBm
+2025-08-21 18:28:24,458 - DEBUG - Métricas: L1=1.0, L3=0.5, TOTAL=0.85
+2025-08-21 18:28:24,458 - DEBUG - Sample 685dda6a-915e-4f93-831a-6c83086de948 salvo com sucesso
+2025-08-21 18:28:24,458 - INFO - Simulação concluída com sucesso. Run ID: 73de18c1-582a-4b90-bdba-1a31fe8f0d3c
+2025-08-21 18:28:24,458 - INFO - Simulação executada com sucesso. Run ID: 73de18c1-582a-4b90-bdba-1a31fe8f0d3c
+2025-08-21 18:37:33,451 - INFO - Recebida requisição de simulação: scenario_id='ee263cd9-f9a7-47ca-bc1b-33de9fbe0f7f' aps_override=[APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:37:33,451 - INFO - Iniciando simulação para cenário: ee263cd9-f9a7-47ca-bc1b-33de9fbe0f7f
+2025-08-21 18:37:33,451 - INFO - APs override: [APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:37:33,452 - INFO - Cenário encontrado: Demo Galpão (ID: ee263cd9-f9a7-47ca-bc1b-33de9fbe0f7f)
+2025-08-21 18:37:33,453 - INFO - Walls: 1 paredes
+2025-08-21 18:37:33,453 - INFO - APs: 3 pontos de acesso
+2025-08-21 18:37:33,453 - INFO - Route: 5 pontos na rota
+2025-08-21 18:37:33,453 - INFO - Aplicando override de APs
+2025-08-21 18:37:33,453 - INFO - AP Deco1 movido para (6.0, 14.0)
+2025-08-21 18:37:33,453 - INFO - AP Deco2 movido para (15.0, 9.0)
+2025-08-21 18:37:33,453 - INFO - AP Deco3 movido para (25.0, 4.0)
+2025-08-21 18:37:33,453 - INFO - Run criado: 5bceba6a-8cd6-42c1-bf90-a842b4928ff8
+2025-08-21 18:37:33,454 - INFO - Simulando ponto 1/5: (2.0, 16.0)
+2025-08-21 18:37:33,454 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-101.4dBm
+2025-08-21 18:37:33,454 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:37:33,454 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-126.7dBm
+2025-08-21 18:37:33,454 - ERROR - Nenhum AP válido encontrado para ponto (2.0, 16.0)
+2025-08-21 18:37:33,454 - INFO - Simulando ponto 2/5: (8.0, 16.0)
+2025-08-21 18:37:33,454 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-97.5dBm
+2025-08-21 18:37:33,454 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-118.3dBm
+2025-08-21 18:37:33,454 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-124.8dBm
+2025-08-21 18:37:33,454 - INFO - Melhor AP: Deco1 com RSSI: -97.5 dBm
+2025-08-21 18:37:33,455 - DEBUG - Métricas: L1=0.5, L3=0.0, TOTAL=0.35
+2025-08-21 18:37:33,455 - DEBUG - Sample 397fbe61-8599-45b9-886a-c9ef7eee9ab1 salvo com sucesso
+2025-08-21 18:37:33,455 - INFO - Simulando ponto 3/5: (12.0, 8.0)
+2025-08-21 18:37:33,455 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-117.0dBm
+2025-08-21 18:37:33,455 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-108.4dBm
+2025-08-21 18:37:33,455 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-121.1dBm
+2025-08-21 18:37:33,455 - ERROR - Nenhum AP válido encontrado para ponto (12.0, 8.0)
+2025-08-21 18:37:33,455 - INFO - Simulando ponto 4/5: (22.0, 8.0)
+2025-08-21 18:37:33,455 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-123.1dBm
+2025-08-21 18:37:33,455 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-115.4dBm
+2025-08-21 18:37:33,456 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-102.4dBm
+2025-08-21 18:37:33,456 - ERROR - Nenhum AP válido encontrado para ponto (22.0, 8.0)
+2025-08-21 18:37:33,456 - INFO - Simulando ponto 5/5: (28.0, 2.0)
+2025-08-21 18:37:33,456 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-126.4dBm
+2025-08-21 18:37:33,456 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:37:33,456 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-99.6dBm
+2025-08-21 18:37:33,456 - INFO - Melhor AP: Deco3 com RSSI: -99.6 dBm
+2025-08-21 18:37:33,456 - DEBUG - Métricas: L1=0.5, L3=0.0, TOTAL=0.35
+2025-08-21 18:37:33,456 - DEBUG - Sample 2bd2a8ab-65b8-4ac7-b6fd-c9c9912d6bdd salvo com sucesso
+2025-08-21 18:37:33,459 - INFO - Simulação concluída com sucesso. Run ID: 5bceba6a-8cd6-42c1-bf90-a842b4928ff8
+2025-08-21 18:37:33,460 - INFO - Simulação executada com sucesso. Run ID: 5bceba6a-8cd6-42c1-bf90-a842b4928ff8
+2025-08-21 18:37:38,310 - INFO - Recebida requisição de simulação: scenario_id='c9c299b3-806b-4302-b3eb-ebeb7c9a6d4e' aps_override=[APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:37:38,310 - INFO - Iniciando simulação para cenário: c9c299b3-806b-4302-b3eb-ebeb7c9a6d4e
+2025-08-21 18:37:38,310 - INFO - APs override: [APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:37:38,311 - INFO - Cenário encontrado: Demo Galpão (ID: c9c299b3-806b-4302-b3eb-ebeb7c9a6d4e)
+2025-08-21 18:37:38,312 - INFO - Walls: 1 paredes
+2025-08-21 18:37:38,312 - INFO - APs: 3 pontos de acesso
+2025-08-21 18:37:38,312 - INFO - Route: 5 pontos na rota
+2025-08-21 18:37:38,312 - INFO - Aplicando override de APs
+2025-08-21 18:37:38,312 - INFO - AP Deco1 movido para (6.0, 14.0)
+2025-08-21 18:37:38,312 - INFO - AP Deco2 movido para (15.0, 9.0)
+2025-08-21 18:37:38,312 - INFO - AP Deco3 movido para (25.0, 4.0)
+2025-08-21 18:37:38,312 - INFO - Run criado: e2c6ce66-a379-4989-9496-313bdeac2016
+2025-08-21 18:37:38,312 - INFO - Simulando ponto 1/5: (2.0, 16.0)
+2025-08-21 18:37:38,312 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-101.4dBm
+2025-08-21 18:37:38,312 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:37:38,312 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-126.7dBm
+2025-08-21 18:37:38,312 - ERROR - Nenhum AP válido encontrado para ponto (2.0, 16.0)
+2025-08-21 18:37:38,312 - INFO - Simulando ponto 2/5: (8.0, 16.0)
+2025-08-21 18:37:38,312 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-97.5dBm
+2025-08-21 18:37:38,312 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-118.3dBm
+2025-08-21 18:37:38,312 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-124.8dBm
+2025-08-21 18:37:38,312 - INFO - Melhor AP: Deco1 com RSSI: -97.5 dBm
+2025-08-21 18:37:38,313 - DEBUG - Métricas: L1=0.5, L3=0.0, TOTAL=0.35
+2025-08-21 18:37:38,313 - DEBUG - Sample db6dece9-854f-40e6-9949-ca7c7b3a1e07 salvo com sucesso
+2025-08-21 18:37:38,313 - INFO - Simulando ponto 3/5: (12.0, 8.0)
+2025-08-21 18:37:38,313 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-117.0dBm
+2025-08-21 18:37:38,313 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-108.4dBm
+2025-08-21 18:37:38,313 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-121.1dBm
+2025-08-21 18:37:38,313 - ERROR - Nenhum AP válido encontrado para ponto (12.0, 8.0)
+2025-08-21 18:37:38,313 - INFO - Simulando ponto 4/5: (22.0, 8.0)
+2025-08-21 18:37:38,313 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-123.1dBm
+2025-08-21 18:37:38,313 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-115.4dBm
+2025-08-21 18:37:38,313 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-102.4dBm
+2025-08-21 18:37:38,313 - ERROR - Nenhum AP válido encontrado para ponto (22.0, 8.0)
+2025-08-21 18:37:38,313 - INFO - Simulando ponto 5/5: (28.0, 2.0)
+2025-08-21 18:37:38,313 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-126.4dBm
+2025-08-21 18:37:38,313 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:37:38,313 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-99.6dBm
+2025-08-21 18:37:38,313 - INFO - Melhor AP: Deco3 com RSSI: -99.6 dBm
+2025-08-21 18:37:38,313 - DEBUG - Métricas: L1=0.5, L3=0.0, TOTAL=0.35
+2025-08-21 18:37:38,313 - DEBUG - Sample 99c94314-f2f9-4299-a3c9-b4dafb96ae8a salvo com sucesso
+2025-08-21 18:37:38,314 - INFO - Simulação concluída com sucesso. Run ID: e2c6ce66-a379-4989-9496-313bdeac2016
+2025-08-21 18:37:38,314 - INFO - Simulação executada com sucesso. Run ID: e2c6ce66-a379-4989-9496-313bdeac2016
+2025-08-21 18:37:42,346 - INFO - Recebida requisição de simulação: scenario_id='c9c299b3-806b-4302-b3eb-ebeb7c9a6d4e' aps_override=[APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:37:42,347 - INFO - Iniciando simulação para cenário: c9c299b3-806b-4302-b3eb-ebeb7c9a6d4e
+2025-08-21 18:37:42,347 - INFO - APs override: [APOverride(name='Deco1', x=6.0, y=14.0), APOverride(name='Deco2', x=15.0, y=9.0), APOverride(name='Deco3', x=25.0, y=4.0)]
+2025-08-21 18:37:42,351 - INFO - Cenário encontrado: Demo Galpão (ID: c9c299b3-806b-4302-b3eb-ebeb7c9a6d4e)
+2025-08-21 18:37:42,351 - INFO - Walls: 1 paredes
+2025-08-21 18:37:42,351 - INFO - APs: 3 pontos de acesso
+2025-08-21 18:37:42,352 - INFO - Route: 5 pontos na rota
+2025-08-21 18:37:42,352 - INFO - Aplicando override de APs
+2025-08-21 18:37:42,352 - INFO - AP Deco1 movido para (6.0, 14.0)
+2025-08-21 18:37:42,352 - INFO - AP Deco2 movido para (15.0, 9.0)
+2025-08-21 18:37:42,352 - INFO - AP Deco3 movido para (25.0, 4.0)
+2025-08-21 18:37:42,352 - INFO - Run criado: 1f1b3c71-6481-4ddc-840d-e489e4cb7466
+2025-08-21 18:37:42,353 - INFO - Simulando ponto 1/5: (2.0, 16.0)
+2025-08-21 18:37:42,353 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-101.4dBm
+2025-08-21 18:37:42,353 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:37:42,353 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-126.7dBm
+2025-08-21 18:37:42,353 - ERROR - Nenhum AP válido encontrado para ponto (2.0, 16.0)
+2025-08-21 18:37:42,353 - INFO - Simulando ponto 2/5: (8.0, 16.0)
+2025-08-21 18:37:42,354 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-97.5dBm
+2025-08-21 18:37:42,354 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-118.3dBm
+2025-08-21 18:37:42,354 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-124.8dBm
+2025-08-21 18:37:42,354 - INFO - Melhor AP: Deco1 com RSSI: -97.5 dBm
+2025-08-21 18:37:42,354 - DEBUG - Métricas: L1=0.5, L3=0.0, TOTAL=0.35
+2025-08-21 18:37:42,354 - DEBUG - Sample b8c076ba-1abd-40d0-b4f1-887beb41620a salvo com sucesso
+2025-08-21 18:37:42,355 - INFO - Simulando ponto 3/5: (12.0, 8.0)
+2025-08-21 18:37:42,355 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-117.0dBm
+2025-08-21 18:37:42,355 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-108.4dBm
+2025-08-21 18:37:42,355 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-121.1dBm
+2025-08-21 18:37:42,355 - ERROR - Nenhum AP válido encontrado para ponto (12.0, 8.0)
+2025-08-21 18:37:42,355 - INFO - Simulando ponto 4/5: (22.0, 8.0)
+2025-08-21 18:37:42,355 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-123.1dBm
+2025-08-21 18:37:42,355 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-115.4dBm
+2025-08-21 18:37:42,355 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-102.4dBm
+2025-08-21 18:37:42,355 - ERROR - Nenhum AP válido encontrado para ponto (22.0, 8.0)
+2025-08-21 18:37:42,355 - INFO - Simulando ponto 5/5: (28.0, 2.0)
+2025-08-21 18:37:42,356 - DEBUG - AP Deco1: pos=(6.0,14.0), RSSI=-126.4dBm
+2025-08-21 18:37:42,356 - DEBUG - AP Deco2: pos=(15.0,9.0), RSSI=-121.8dBm
+2025-08-21 18:37:42,356 - DEBUG - AP Deco3: pos=(25.0,4.0), RSSI=-99.6dBm
+2025-08-21 18:37:42,356 - INFO - Melhor AP: Deco3 com RSSI: -99.6 dBm
+2025-08-21 18:37:42,356 - DEBUG - Métricas: L1=0.5, L3=0.0, TOTAL=0.35
+2025-08-21 18:37:42,356 - DEBUG - Sample f3ec4c7f-b0f6-4470-873b-d2c2a3505a16 salvo com sucesso
+2025-08-21 18:37:42,357 - INFO - Simulação concluída com sucesso. Run ID: 1f1b3c71-6481-4ddc-840d-e489e4cb7466
+2025-08-21 18:37:42,360 - INFO - Simulação executada com sucesso. Run ID: 1f1b3c71-6481-4ddc-840d-e489e4cb7466
